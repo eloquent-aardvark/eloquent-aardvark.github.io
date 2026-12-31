@@ -1,0 +1,7 @@
+title: Eloquent Aardvark
+description: A blog by Eloquent Aardvark.
+url: "https://eloquent-aardvark.github.io"
+baseurl: ""
+theme: minima
+plugins:
+  - jekyll-feed
